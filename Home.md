@@ -19,3 +19,15 @@
        6. Open android/app/build.gradle
        7. Add `multiDexEnabled true` into defaultConfig
 
+## SDK Supported Features:
+   * Authentication
+   * Start meeting
+   * Join meeting
+
+## SDK issues:
+   * Waiting room enabled: Not supported on iOS only
+   * Custom UI not supported
+   * Video enabled meeting connection timeout: iOS only(Resolved by customising SDK)
+
+## Bug Resolutions(So far):
+   * SDK Issue # 3 resolved by disabling video while joining the meeting. For details check (RNZoomUsManager.m file).
