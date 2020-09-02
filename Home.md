@@ -2,6 +2,7 @@
 
 ## - Dependencies:
 “@mokriya/react-native-zoom-us-bridge": "0.0.6"``
+**Note:** To install this run `npm install @mokriya/react-native-zoom-us-bridge` inside react native project.
 
 ## - Installation(iOS/Android)
    ### iOS:
