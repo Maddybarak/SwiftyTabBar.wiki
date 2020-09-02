@@ -1,7 +1,7 @@
 # Zoom POS Integration For Premier
 
 ## - Dependencies:
-“@mokriya/react-native-zoom-us-bridge": "0.0.6"``
+We have used [Zoom US Bridge](https://github.com/mokriya-org/react-native-zoom-us-bridge) for zoom integration. 
 
 **Note:** To install this run `npm install @mokriya/react-native-zoom-us-bridge` inside react native project.
 
